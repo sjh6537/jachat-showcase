@@ -53,6 +53,18 @@ A third terminal option, Gemini CLI (`--agent gemini`), is also supported; you p
 
 A dedicated JaChat bot on Grok Bot loads the v1.7.2-grokbot rules. It does not need an API key. Practice happens in the Grok Bot app (phone or desktop) with the tappable menu and voice memos described above.
 
+## Screenshots
+
+These images show real Composer 2.5 output from a JaChat CLI session (`./start_chat.sh -a cursor`, vLite rules), presented as a clean terminal rendering.
+
+**A short self-introduction.** A line in Traditional Chinese is turned into polite (K) and casual (P) Japanese. Pressing `R` shows the reply in both registers, which follows up by asking what film was watched.
+
+![JaChat CLI: a Chinese self-introduction, with polite and casual Japanese and a follow-up reply](screenshots/cli-01.png)
+
+**A correction, then a follow-up.** The typo `見るました` is corrected to `見ました` / `見た`. Pressing `R` shows a reply that asks which Studio Ghibli film was watched.
+
+![JaChat CLI: correcting 見るました to 見ました / 見た, then a follow-up question](screenshots/cli-02.png)
+
 ## Example exchange
 
 The following is an **illustrative example**, not a transcript of a live session. It follows the Grok Bot (general) layout.
