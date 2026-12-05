@@ -55,6 +55,20 @@ A dedicated JaChat bot on Grok Bot loads the v1.7.2-grokbot rules. It does not n
 
 ## Screenshots
 
+### Grok Bot
+
+These are real screenshots from the JaChat bot in the Grok Bot app.
+
+**Planning a trip to Ishigaki.** A question in Traditional Chinese about places to visit on Ishigaki and how to arrange a five-day, four-night itinerary. JaChat replies with the original line, polite (1) and casual (2) Japanese, then polite and casual replies (3)–(6) with Traditional Chinese glosses, a short tip on how「五天四夜」is said in Japanese, and a tappable menu titled「要朗讀哪一句？」with options A–D.
+
+![JaChat on Grok Bot: an Ishigaki trip question, the full practice card, and a tappable read-aloud menu](screenshots/bot-01.png)
+
+**Reading two lines aloud.** After tapping B (the casual translation) and D (the casual reply), JaChat shows each chosen Japanese sentence and a Japanese voice memo (0:06 and 0:20).
+
+![JaChat on Grok Bot: tapping B and D plays a voice memo of the selected sentence](screenshots/bot-02.png)
+
+### CLI
+
 These images show real Composer 2.5 output from a JaChat CLI session (`./start_chat.sh -a cursor`, vLite rules), presented as a clean terminal rendering.
 
 **A short self-introduction.** A line in Traditional Chinese is turned into polite (K) and casual (P) Japanese. Pressing `R` shows the reply in both registers, which follows up by asking what film was watched.
