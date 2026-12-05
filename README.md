@@ -53,17 +53,6 @@ A third terminal option, Gemini CLI (`--agent gemini`), is also supported; you p
 
 A dedicated JaChat bot on Grok Bot loads the v1.7.2-grokbot rules. It does not need an API key. Practice happens in the Grok Bot app (phone or desktop) with the tappable menu and voice memos described above.
 
-## How it is developed
-
-```mermaid
-flowchart LR
-  James[James] --> Coord[Bot Boss coordinator bot]
-  Coord --> Agents[Grok Build cloud agents]
-  Agents --> PRs[Pull requests with test evidence]
-```
-
-James works through a coordinator bot (Bot Boss), which turns a request into a task and hands the coding to Grok Build cloud agents. The agents open pull requests that include test results. For example, pull request #1 in the private source repo added the Grok terminal agent. Before merge, `python3 tests/test_grok_chat.py` (13 tests passed) and `bash tests/test_start_chat.sh` passed.
-
 ## Example exchange
 
 The following is an **illustrative example**, not a transcript of a live session. It follows the Grok Bot (general) layout.
