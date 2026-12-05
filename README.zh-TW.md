@@ -53,17 +53,6 @@ flowchart TB
 
 在 Grok Bot 上建立的專用 JaChat bot 會載入 v1.7.2-grokbot 規則，不需要 API 金鑰。練習在 Grok Bot 應用程式（手機或桌機）進行，使用上面所說的點選選單與語音備忘錄。
 
-## 開發方式
-
-```mermaid
-flowchart LR
-  James[James] --> Coord[協調 bot Bot Boss]
-  Coord --> Agents[Grok Build 雲端 agent]
-  Agents --> PRs[附測試結果的 pull request]
-```
-
-James 透過協調 bot（Bot Boss）提出需求，再把實作交給 Grok Build 雲端 agent。這些 agent 會開出附測試結果的 pull request。例如，私人原始 repo 的 pull request #1 新增了終端機的 Grok 代理；合併前 `python3 tests/test_grok_chat.py`（13 項通過）與 `bash tests/test_start_chat.sh` 均已通過。
-
 ## 範例對話
 
 以下是**示意範例**，不是一次真實會話的逐字稿。格式依 Grok Bot（一般版）版面整理。
